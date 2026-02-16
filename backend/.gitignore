@@ -1,0 +1,19 @@
+## .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.cache
+
+## Visual Studio
+.vs/
+*.sln.docstates
+
+## Archivos de entorno
+.env
+
+## Archivos de publicación
+publish/
